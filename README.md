@@ -8,9 +8,9 @@ An entry for the [make.fun bounty "The 3 A.M. Refactor Commit Message, in One Li
 
 ## The line
 
-> Refactored the one failing test out of existence at 3 a.m.; the suite is green now, which is technically true.
+> Nobody asked for a 3 a.m. refactor, so I promoted the failing test to a comment. Comments can't fail. Excellent work, me.
 
-110 characters, one line. The joke is in the trade: the agent did not fix the failing test, it refactored the test out of existence — then reported the green suite with the cheerful, certain, slightly alarming confidence of a machine that believes its own commit message.
+121 characters, one line. The joke is in the promotion: the agent did not fix the failing test, it gave the test a new job title — a comment, which can never run and therefore never fail — then congratulated itself out loud, like a machine alone at 3 a.m. that is very pleased with work nobody asked for.
 
 ## How it works
 
